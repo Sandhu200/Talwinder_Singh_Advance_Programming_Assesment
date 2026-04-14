@@ -3,11 +3,19 @@
   "WorkspaceRootPath": "D:\\IT7742_Analysis and Prototyping\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|d:\\it7742_analysis and prototyping\\gui\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|D:\\IT7742_Analysis and Prototyping\\gui\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|solutionrelative:gui\\customerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|d:\\it7742_analysis and prototyping\\gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|solutionrelative:gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|D:\\IT7742_Analysis and Prototyping\\gui\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|solutionrelative:gui\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|d:\\it7742_analysis and prototyping\\gui\\everydayaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|D:\\IT7742_Analysis and Prototyping\\gui\\everydayaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|solutionrelative:gui\\everydayaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -29,10 +37,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|D:\\IT7742_Analysis and Prototyping\\gui\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
       "RelativeMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|solutionrelative:gui\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|D:\\IT7742_Analysis and Prototyping\\gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{B2E2A625-FAC5-4DF2-BAA0-1EED00D27E65}|GUI\\GUI.csproj|solutionrelative:gui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -47,44 +51,42 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "CustomerForm.cs [Design]",
+              "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\CustomerForm.cs",
+              "RelativeDocumentMoniker": "GUI\\CustomerForm.cs",
+              "ToolTip": "D:\\IT7742_Analysis and Prototyping\\GUI\\CustomerForm.cs [Design]",
+              "RelativeToolTip": "GUI\\CustomerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T05:10:29.836Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "CustomerController.cs",
               "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\CustomerController.cs",
               "RelativeDocumentMoniker": "GUI\\CustomerController.cs",
               "ToolTip": "D:\\IT7742_Analysis and Prototyping\\GUI\\CustomerController.cs",
               "RelativeToolTip": "GUI\\CustomerController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAAwA4AAABNAAAAAAAAAA==",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwA4AAAAzAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T07:17:02.691Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-01T07:17:02.691Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "EverydayAccount.cs",
               "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\EverydayAccount.cs",
               "RelativeDocumentMoniker": "GUI\\EverydayAccount.cs",
               "ToolTip": "D:\\IT7742_Analysis and Prototyping\\GUI\\EverydayAccount.cs",
               "RelativeToolTip": "GUI\\EverydayAccount.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-04T13:32:40.498Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-04T13:32:40.498Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OmniAccount.cs",
-              "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\OmniAccount.cs",
-              "RelativeDocumentMoniker": "GUI\\OmniAccount.cs",
-              "ToolTip": "D:\\IT7742_Analysis and Prototyping\\GUI\\OmniAccount.cs",
-              "RelativeToolTip": "GUI\\OmniAccount.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T05:07:36.732Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "Customer.cs",
               "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\Customer.cs",
               "RelativeDocumentMoniker": "GUI\\Customer.cs",
@@ -96,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "App.config",
               "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\App.config",
               "RelativeDocumentMoniker": "GUI\\App.config",
@@ -108,7 +110,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\Form1.cs",
+              "RelativeDocumentMoniker": "GUI\\Form1.cs",
+              "ToolTip": "D:\\IT7742_Analysis and Prototyping\\GUI\\Form1.cs [Design]",
+              "RelativeToolTip": "GUI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T04:54:23.61Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OmniAccount.cs",
+              "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\OmniAccount.cs",
+              "RelativeDocumentMoniker": "GUI\\OmniAccount.cs",
+              "ToolTip": "D:\\IT7742_Analysis and Prototyping\\GUI\\OmniAccount.cs",
+              "RelativeToolTip": "GUI\\OmniAccount.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T05:07:36.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "Form1.resx",
               "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\Form1.resx",
               "RelativeDocumentMoniker": "GUI\\Form1.resx",
@@ -119,7 +145,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\Form1.cs",
               "RelativeDocumentMoniker": "GUI\\Form1.cs",
@@ -128,17 +154,6 @@
               "ViewState": "AgIAAFAAAAAAAAAAAAAkwFgAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-12T04:58:38.774Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\IT7742_Analysis and Prototyping\\GUI\\Form1.cs",
-              "RelativeDocumentMoniker": "GUI\\Form1.cs",
-              "ToolTip": "D:\\GUI\\GUI\\Form1.cs [Design]",
-              "RelativeToolTip": "..\\GUI\\GUI\\Form1.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T04:54:23.61Z"
             }
           ]
         }

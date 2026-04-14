@@ -8,6 +8,7 @@ namespace GUI
 {
     public class EverydayAccount : Account
     {
+        public EverydayAccount() { }
         public EverydayAccount(int id, double balance) : base(id, balance)
         {
             InterestRate = 0;

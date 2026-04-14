@@ -8,6 +8,7 @@ namespace GUI
 {
     public class OmniAccount : Account
     {
+        public OmniAccount() { }
         public OmniAccount(int id, double balance, double interestRate, double overdraftLimit, double fee) : base(id, balance)
         {
             InterestRate = interestRate;

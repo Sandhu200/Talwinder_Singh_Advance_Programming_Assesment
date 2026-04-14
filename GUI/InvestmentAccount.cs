@@ -8,6 +8,7 @@ namespace GUI
 {
     public class InvestmentAccount : Account
     {
+        public InvestmentAccount() { }
         public InvestmentAccount(int id, double balance, double interestRate, double fee) : base(id, balance)
         {
             InterestRate = interestRate;
